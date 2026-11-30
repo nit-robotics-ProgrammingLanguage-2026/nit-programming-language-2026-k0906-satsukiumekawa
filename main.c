@@ -46,7 +46,7 @@ int find(char str[])
         case 2:
             if (str[i] == 'c')
             {
-                return i - 2;
+          　　  return i - 1;
             }
             else if (str[i] == 'a')
             {
